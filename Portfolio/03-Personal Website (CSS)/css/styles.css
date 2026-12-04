@@ -1,17 +1,3 @@
-/* =========================================================
-   MIS COLORES
-   Fondo de la página ......... #1B2A41 (azul noche)
-   Fondo de secciones pares ... #243B55 (azul un poco más claro)
-   Texto ...................... #EAF6F6 (casi blanco)
-   Color 1 (h1) ............... #F7C59F (durazno)
-   Color 2 (h2) ............... #9AD1D4 (aqua)
-   Color 3 (h3) ............... #F4A7B9 (rosa)
-   ========================================================= */
-
-
-/* ===================== LOOK & FEEL ===================== */
-
-/* Toda la página */
 body {
   margin: 0;                          /* quito el espacio de las orillas */
   background-color: #1B2A41;          /* color de fondo de todo mi sitio */
@@ -42,7 +28,6 @@ h3 {
   color: #F4A7B9;                     /* mi tercer color (rosa) */
 }
 
-/* Las líneas que separan las secciones */
 hr {
   border: dotted #EAF6F6 6px;         /* puntitos, color #EAF6F6, de 6px */
   border-bottom: none;                /* le quito el borde de abajo */
@@ -50,13 +35,11 @@ hr {
   margin: 100px auto;                 /* 100px arriba y abajo, "auto" la centra */
 }
 
-/* Centro las listas junto con sus números */
 ol, ul {
   display: inline-block;              /* la lista mide lo que su texto y así se centra */
   text-align: left;                   /* adentro, el texto va junto a su número */
 }
 
-/* Centro las tablas (text-align no las centra) */
 table {
   margin: 0 auto;
 }
@@ -68,7 +51,6 @@ a {
   font-weight: bold;                  /* en negritas */
 }
 
-/* Cuando paso el mouse encima de un link */
 a:hover {
   color: green;                       /* se pone verde */
 }
@@ -80,10 +62,6 @@ td a img {
   border-radius: 50%;                 /* redondos */
 }
 
-
-/* ================= LAYOUTS & ORGANIZATION ================= */
-
-/* Cada sección está en un div con la clase "section" */
 .section {
   padding: 50px 10%;                  /* espacio por dentro: 50px arriba/abajo y 10% a los lados */
 }
@@ -93,44 +71,34 @@ td a img {
   background-color: #243B55;
 }
 
-
-/* ---------- Heroes como "Meet the team" ---------- */
-
-/* La fila con las 3 tarjetas, una junto a otra */
 .row {
   display: flex;                      /* pone las tarjetas en fila */
   justify-content: center;            /* y las centra */
 }
 
-/* Cada columna ocupa un tercio */
 .column {
   width: 33.3%;
   padding: 0 8px;                     /* espacio entre tarjetas */
 }
 
-/* La tarjeta de cada persona */
 .card {
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4);  /* sombrita */
 }
 
-/* La foto de cada tarjeta */
 .card img {
   width: 100%;                        /* ocupa todo el ancho de la tarjeta */
   height: 250px;                      /* todas del mismo alto */
   object-fit: cover;                  /* recorta la foto para que no se aplaste */
 }
 
-/* El texto dentro de la tarjeta */
 .container {
   padding: 0 16px 16px;
 }
 
-/* La profesión de cada persona */
 .title {
   color: grey;
 }
 
-/* El botón de cada tarjeta */
 .button {
   display: inline-block;
   padding: 8px 20px;
@@ -138,10 +106,6 @@ td a img {
   color: #1B2A41;
 }
 
-
-/* ---------- Formulario ---------- */
-
-/* La caja del formulario */
 form {
   border: 4px dotted #9AD1D4;         /* borde punteado alrededor */
   background-color: #2C4A6E;          /* otro color de fondo para el formulario */

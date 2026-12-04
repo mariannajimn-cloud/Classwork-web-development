@@ -122,3 +122,32 @@ textarea {
   background-color: #D6ECF0;          /* azul clarito que combina con el formulario */
   padding: 8px;
 }
+
+/* ---------- Montaña y nubes ---------- */
+
+/* La montaña se queda en su lugar */
+.mountain {
+  position: static;     /* static = se queda donde está, no se mueve */
+  display: block;       /* la pongo en su propia línea */
+  margin: 0 auto;       /* y la centro */
+  width: 400px;
+}
+
+/* nubes */
+.top-cloud,
+.bottom-cloud {
+  position: sticky;     /* sticky = se pega a la pantalla al hacer scroll */
+  display: block;       /* cada nube en su propia línea para moverla a un lado */
+  width: 140px;
+}
+
+.top-cloud {
+  top: 20px;            /* se pega a 20px del borde de arriba */
+  margin-left: 10%;     /* la mando a la izquierda */
+}
+
+.bottom-cloud {
+  top: 60px;            /* se pega a 60px del borde de arriba */
+  margin-left: auto;    /* la mando a la derecha */
+  margin-right: 10%;
+}

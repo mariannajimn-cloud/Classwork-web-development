@@ -1,3 +1,153 @@
 body {
-  margin: 0;
+  margin: 0;                          /* quito el espacio de las orillas */
+  background-color: #1B2A41;          /* color de fondo de todo mi sitio */
+  color: #EAF6F6;                     /* texto clarito para que se lea */
+  font-family: 'Merriweather', serif; /* fuente de todo el sitio */
+  text-align: center;                 /* centro todo */
+}
+
+/* Títulos grandes */
+h1 {
+  font-family: 'Sacramento', cursive; /* letra tipo manuscrita */
+  color: #F7C59F;                     /* mi primer color (durazno) */
+  font-size: 5.5rem;                  /* 5.5 veces el tamaño normal de letra */
+  margin: 50px;                       /* 50px de espacio alrededor */
+}
+
+/* Títulos de cada sección */
+h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.5rem;                  /* 2.5 veces el tamaño normal de letra */
+  padding-bottom: 10px;               /* 10px de espacio por abajo */
+  color: #9AD1D4;                     /* mi segundo color (aqua) */
+}
+
+/* Subtítulos */
+h3 {
+  font-family: 'Montserrat', sans-serif;
+  color: #F4A7B9;                     /* mi tercer color (rosa) */
+}
+
+hr {
+  border: dotted #EAF6F6 6px;         /* puntitos, color #EAF6F6, de 6px */
+  border-bottom: none;                /* le quito el borde de abajo */
+  width: 4%;                          /* solo ocupa el 4% de la pantalla */
+  margin: 100px auto;                 /* 100px arriba y abajo, "auto" la centra */
+}
+
+ol, ul {
+  display: inline-block;              /* la lista mide lo que su texto y así se centra */
+  text-align: left;                   /* adentro, el texto va junto a su número */
+}
+
+table {
+  margin: 0 auto;
+}
+
+/* Los links */
+a {
+  color: #9AD1D4;                     /* color que se lea sobre el fondo oscuro */
+  text-decoration: none;              /* sin subrayado */
+  font-weight: bold;                  /* en negritas */
+}
+
+a:hover {
+  color: green;                       /* se pone verde */
+}
+
+/* Los logos de mis escuelas (son las imágenes que están dentro de un link) */
+td a img {
+  max-width: 100px;                   /* máximo 100px de ancho */
+  max-height: 100px;                  /* máximo 100px de alto */
+  border-radius: 50%;                 /* redondos */
+}
+
+.section {
+  padding: 50px 10%;                  /* espacio por dentro: 50px arriba/abajo y 10% a los lados */
+}
+
+/* A las secciones pares les pongo otro color de fondo */
+.section:nth-of-type(even) {
+  background-color: #243B55;
+}
+
+.row {
+  display: flex;                      /* pone las tarjetas en fila */
+  justify-content: center;            /* y las centra */
+}
+
+.column {
+  width: 33.3%;
+  padding: 0 8px;                     /* espacio entre tarjetas */
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.4);  /* sombrita */
+}
+
+.card img {
+  width: 100%;                        /* ocupa todo el ancho de la tarjeta */
+  height: 250px;                      /* todas del mismo alto */
+  object-fit: cover;                  /* recorta la foto para que no se aplaste */
+}
+
+.container {
+  padding: 0 16px 16px;
+}
+
+.title {
+  color: grey;
+}
+
+.button {
+  display: inline-block;
+  padding: 8px 20px;
+  background-color: #9AD1D4;
+  color: #1B2A41;
+}
+
+form {
+  border: 4px dotted #9AD1D4;         /* borde punteado alrededor */
+  background-color: #2C4A6E;          /* otro color de fondo para el formulario */
+  max-width: 420px;                   /* que no sea tan ancho */
+  margin: 0 auto;                     /* lo centro */
+  padding: 20px;
+}
+
+/* Todos los campos del formulario */
+input,
+select,
+textarea {
+  border-radius: 15px;                /* redondeados */
+  background-color: #D6ECF0;          /* azul clarito que combina con el formulario */
+  padding: 8px;
+}
+
+/* ---------- Montaña y nubes ---------- */
+
+/* La montaña se queda en su lugar */
+.mountain {
+  position: static;     /* static = se queda donde está, no se mueve */
+  display: block;       /* la pongo en su propia línea */
+  margin: 0 auto;       /* y la centro */
+  width: 400px;
+}
+
+/* nubes */
+.top-cloud,
+.bottom-cloud {
+  position: sticky;     /* sticky = se pega a la pantalla al hacer scroll */
+  display: block;       /* cada nube en su propia línea para moverla a un lado */
+  width: 140px;
+}
+
+.top-cloud {
+  top: 20px;            /* se pega a 20px del borde de arriba */
+  margin-left: 10%;     /* la mando a la izquierda */
+}
+
+.bottom-cloud {
+  top: 60px;            /* se pega a 60px del borde de arriba */
+  margin-left: auto;    /* la mando a la derecha */
+  margin-right: 10%;
 }
